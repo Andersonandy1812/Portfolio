@@ -1,250 +1,276 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="app.js">
-    <title>Anderson Rosario</title>
-    <!---Fonts-->
+    <title>Anderson Rosario | Desarrollador de software</title>
+    <meta
+      name="description"
+      content="Portafolio de Anderson J. Rosario Peña, desarrollador de software en República Dominicana. Proyectos en C#, .NET, JavaScript y React."
+    />
+    <meta property="og:title" content="Anderson Rosario | Desarrollador de software" />
+    <meta property="og:description" content="Proyectos en C#, .NET, JavaScript y React." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/img/anderson.jpeg" />
+    <meta name="theme-color" content="#020225" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23020225'/%3E%3Ctext x='50%25' y='56%25' font-family='Arial' font-weight='700' font-size='28' fill='%2320A4F3' text-anchor='middle' dominant-baseline='middle'%3EAR%3C/text%3E%3C/svg%3E"
+    />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;
-        0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css" />
   </head>
   <body>
-    <!--------------first page---------------------------------------------->
-  <div class="firstPage" id="firstPage">
-    <nav>
-      <div class="container">
-        <div class="left-list">
-          <ul>
-            <li><a href="">Anderson Rosario</a></li>
-          </ul>
-        </div>
-        <!-----Adding a nabvar to this side-->
-        <div class="right-list" id="right-list">
-            <a href="#aboutMe">Sobre mí</a>
-            <a href="#Proyects">Proyectos</a>
-            <a href="/download/Anderson Resume(curriculum).pdf" download="Anderson Curriculum">Curriculum</a>
-            <a href="#contactMe">Contacto</a>
-        <!--This is to make this web responsive, just show this button when the display is x px-->
-            <a href="javascript:void(0);" class="icon" onclick="myFunction()">
-            <i class="fa fa-bars"></i>
-          </a>
-        </div>
-      </div>
-    </nav>
-    <br />
-    <section>
-      <div class="bodyPage">
-        <h3>
-          Soy <span>Anderson Rosario</span>
-          <br />
-          Software Developer
-        </h3>
-          <a class="btnCv" href="download/Anderson(curriculum).pdf" download="Anderson Curriculum">
-          <img src="img/pdfIcon.png" alt="" />
-          Descargar CV
-          </a>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-      </div>
-    </section>
-    <a class="volverPrincipal" id="volverPrincipal" >
-      <img src="img/flecha-hacia-arriba.png" alt="">
-    </a>
-  </div>
-    <!----------------About me---------------------------->
-    <section class="aboutMe" id="aboutMe">
-      <div class="containerAboutMe">
-        <div class="aboutMeText">
-          <h4>Sobre mi</h4>
-          <br />
-          <p>
-            ¡Hola! Soy <span>Anderson J. Rosario Peña</span>, un apasionado del
-            desarrollo de software. Desde pequeño, siempre he tenido una gran
-            curiosidad por como funcionan los softwares, lo que me llevó a
-            estudiar <span>Software developer</span> y a querer dedicarme
-            profesionalmente a ello. <br /><br />
-            A lo largo de mi carrera, he tenido la oportunidad de trabajar en
-            diversos proyectos que me han permitido
-            <span>desarrollar mis habilidades</span> en el desarrollo de
-            aplicaciones y programas. Me encanta enfrentar nuevos desafíos y
-            encontrar soluciones creativas a los problemas. <br /><br />
+    <!-- Barra de navegación -->
+    <header class="site-header" id="inicio">
+      <nav class="nav container" aria-label="Principal">
+        <a class="nav__brand" href="#inicio">Anderson Rosario</a>
+        <button
+          class="nav__toggle"
+          id="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Abrir menú"
+        >
+          <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+        <ul class="nav__menu" id="nav-menu">
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#trayectoria">Trayectoria</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <!-- Portada -->
+      <section class="hero">
+        <div class="container hero__inner">
+          <p class="hero__kicker">Hola, soy</p>
+          <h1 class="hero__title">Anderson <span>Rosario</span></h1>
+          <p class="hero__role">Desarrollador de software · C#, .NET, JavaScript y React</p>
+          <p class="hero__pitch">
+            Construyo aplicaciones web y de escritorio, desde CRUDs con arquitectura
+            por capas hasta interfaces en React.
           </p>
-        </div>
-        <div class="image">
-          <img src="img/aboutmeImagee.jpeg" alt="" />
-        </div>
-      </div>
-    </section>
-    <!-----------------Proyecs------------------------>
-    <hr>
-    <section class="Proyects" id="Proyects">
-      <div class="containerProyects">
-          <h4>Mis proyectos</h4>
-          <hr>
-        <!--<div class="slider">-->
-            <div class="firstProyect">
-                <div class="tittle">
-                  <h3>Muro interactivo</h3>
-                </div>
-                <div class="proyect">
-                  <div class="paragraf">
-                    <p>
-                      Este es un muro donde las personas tienen un login y
-                      despues que tu te registras va y se guarda la informacion
-                      del registro en la API donde alla se encutran la
-                      informaciones subidas en muro, donde cada usuario puede
-                      realizar un comentario.
-                      <h3>Tecnologias utilizadas:</h3>
-                    </p>
-                    <div class="tecnologiesProyectMuro">
-                      <div class="tecnologies">
-                          <p>React</p>
-                          <img src="img/react.png" alt="">
-                      </div>
-                      <div class="tecnologies">
-                          <p>Js</p>
-                          <img src="img/js.png" alt="">
-                      </div>
-                      <div class="tecnologies">
-                          <p>css</p>
-                          <img src="img/css.png" alt="">
-                      </div>
-                      <div class="tecnologies">
-                          <p>html</p>
-                          <img src="img/html.png" alt="">
-                      </div>
-                      </div>
-                  </div>
-                  <div class="imageProyect">
-                    <img src="img/muroInteractivo/inside.png" alt="" />
-                  </div>
-                </div>
-            </div>
-            <hr>
-            <div class="firstProyect">
-              <div class="tittle">
-                <h3>Agenda</h3>
-              </div>
-              <div class="proyect">
-                <div class="imageProyect">
-                  <img src="img/agenda/agenda.png" alt="">
-                </div>
-                <div class="paragraf">
-                  <p>Este es un CRUD para hacer una agenda donde se pueden crear, almacenar
-                    editar y eliminar un archivo.
-                    <br><br><br><br>
-                    <h3>Tecnologias utilizadas:</h3>
-                  </p>
-                  <div class="tecnologiesProyectMuro">
-                    <div class="tecnologies">
-                      <p>Js</p>
-                      <img src="img/js.png" alt="">
-                    </div>
-                    <div class="tecnologies">
-                      <p>css</p>
-                      <img src="img/css.png" alt="">
-                    </div>
-                    <div class="tecnologies">
-                      <p>html</p>
-                      <img src="img/html.png" alt="">
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <hr>
-            <!--------------------------Third Slide----------------------->
-            <div class="firstProyect">
-              <div class="tittle">
-                <h3>EMarket</h3>
-              </div>
-              <div class="proyect">
-                <div class="paragraf">
-                  <p>Este es un proyecto hecho en MVC .Net 6 hecho en la <span>Arquitectura 
-                    Onion</span> Este fue uno de los mas complicados proyectos para mi ya que 
-                    como es una arquitectura tuve que estudiarla mucho para poder entender como 
-                    se realizaba.
-                  </p>
-                  <h3>Tecnologias utilizadas:</h3>
-                  <div class="tecnologiesEMarket">
-                    <div class="cSharp">
-                      <p>C&#x23;</p>
-                      <img src="img/c-sharp.png" alt="">
-                    </div>
-                    <div class="bootstrap5">
-                      <P>Bootstrap 5</P>
-                      <img src="img/bootstrap.png" alt="">
-                    </div>
-                    <div class="html">
-                      <p>html</p>
-                      <img src="img/html.png" alt="">
-                  </div>
-                  </div>
-                </div>
-                <div class="imageProyect">
-                  <img src="img/EMarket/principal.png" alt="">
-                </div>
-              </div>
-          <!--</div>-->
-        </div>
-      </div>
-    </section>
-    <!------------------------Contact me ------------------------------------->
-    <section class="contactMe" id="contactMe">
-      <div class="containerContactMe">
-        <h2 class="tittleBox">Formas de Contacto</h2>
-        <div class="boxesContact">
-          <div class="boxMail">
-            <form action="https://api.web3forms.com/submit" method="POST">
-              <div class="boxInput">
-                <input
-                  type="text"
-                  id="Titulo"
-                  name="Titulo"
-                  required="required"
-                />
-                <span>Titulo:</span>
-              </div>
-              <div class="boxInput">
-                <input
-                  type="text"
-                  name="Email"
-                  id="Email"
-                  required="required"
-                />
-                <span>email:</span>
-              </div>
-              <div class="boxInput">
-                <textarea name="message" required="required"></textarea>
-                <span>mensaje: </span>
-              </div>
-              <input type="hidden" name="access_key" value="8e2d9a22-94c8-49f0-baae-0aabeab489a6">
-              <button class="boxInputButton" type="submit" value="enviar email">Enviar</button>
-            </form>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#proyectos">Ver proyectos</a>
+            <a class="btn btn--ghost" href="assets/cv/cv-anderson-rosario-es.pdf" download>CV en español</a>
+            <a class="btn btn--ghost" href="assets/cv/cv-anderson-rosario-en.pdf" download>CV in English</a>
           </div>
-          <div class="boxContact">
-            <h3>Contactame personalmente</h3>
-            <div class="icon">
-              <img src="img/phone-call.png" alt="" />
-            </div>
-            <p>(849) 637-6133</p>
+        </div>
+      </section>
 
-            <div class="icon">
-              <img src="img/gmail.png" alt="" />
+      <!-- Sobre mí -->
+      <section class="section" id="sobre-mi" aria-labelledby="titulo-sobre-mi">
+        <div class="container about">
+          <div class="about__text">
+            <h2 class="section__title" id="titulo-sobre-mi">Sobre mí</h2>
+            <p>
+              Soy <strong>Anderson J. Rosario Peña</strong>. Desde pequeño he tenido
+              curiosidad por cómo funciona el software, y eso me llevó a estudiar
+              desarrollo de software en el ITLA.
+            </p>
+            <p>
+              He trabajado en proyectos que me han ayudado a crecer en el desarrollo de
+              aplicaciones. Me gusta enfrentar nuevos retos y encontrar soluciones
+              creativas a los problemas, y quiero que mi propio trabajo sea lo que me
+              represente.
+            </p>
+            <ul class="facts">
+              <li><span>Ubicación</span>República Dominicana</li>
+              <li><span>Formación</span>Desarrollo de software, ITLA</li>
+              <li><span>Idiomas</span>Español e inglés</li>
+            </ul>
+          </div>
+          <img
+            class="about__photo"
+            src="assets/img/anderson.jpeg"
+            alt="Foto de Anderson Rosario"
+            width="1009"
+            height="1455"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <!-- Habilidades -->
+      <section class="section section--alt" id="habilidades" aria-labelledby="titulo-habilidades">
+        <div class="container">
+          <h2 class="section__title" id="titulo-habilidades">Habilidades</h2>
+          <div class="skills">
+            <div class="skills__group">
+              <h3>Backend</h3>
+              <ul class="chips">
+                <li>C#</li>
+                <li>.NET 6 / ASP.NET MVC</li>
+                <li>SQL Server</li>
+                <li>Arquitectura Onion y por capas</li>
+              </ul>
             </div>
-            <p>anderson.andy1812@gmail.com</p>
+            <div class="skills__group">
+              <h3>Frontend</h3>
+              <ul class="chips">
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Bootstrap 5</li>
+              </ul>
+            </div>
+            <div class="skills__group">
+              <h3>Herramientas y otras</h3>
+              <ul class="chips">
+                <li>Git y GitHub</li>
+                <li>Visual Studio</li>
+                <li>Trabajo en equipo</li>
+                <li>Atención al cliente en inglés</li>
+              </ul>
+            </div>
           </div>
         </div>
+      </section>
+
+      <!-- Trayectoria -->
+      <section class="section" id="trayectoria" aria-labelledby="titulo-trayectoria">
+        <div class="container">
+          <h2 class="section__title" id="titulo-trayectoria">Trayectoria</h2>
+          <div class="timeline-grid">
+            <div>
+              <h3 class="timeline__heading">Experiencia</h3>
+              <ol class="timeline">
+                <li>
+                  <p class="timeline__date">2023 – 2024</p>
+                  <h4>Agente de servicio al cliente · Teleperformance</h4>
+                  <p>Resolvía los problemas de clientes de Norteamérica, en inglés.</p>
+                </li>
+                <li>
+                  <p class="timeline__date">2018 – 2022</p>
+                  <h4>Analista RMA · Omega Tech</h4>
+                  <p>
+                    Coordinaba con suplidores y marcas los equipos defectuosos y daba
+                    seguimiento a su reparación.
+                  </p>
+                </li>
+              </ol>
+            </div>
+            <div>
+              <h3 class="timeline__heading">Formación</h3>
+              <ol class="timeline">
+                <li>
+                  <p class="timeline__date">2023</p>
+                  <h4>Inglés · Dominico Americano</h4>
+                  <p>Nivel intermedio/avanzado.</p>
+                </li>
+                <li>
+                  <p class="timeline__date">2020 – 2023</p>
+                  <h4>Desarrollo de software · ITLA</h4>
+                  <p>Instituto Tecnológico de Las Américas.</p>
+                </li>
+                <li>
+                  <p class="timeline__date">2016 – 2018</p>
+                  <h4>Técnico en Electrónica · Politécnico POMARAY</h4>
+                  <p>Politécnico Madre Rafaela Ibarra.</p>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Proyectos: las tarjetas salen de assets/js/projects.js -->
+      <section class="section section--alt" id="proyectos" aria-labelledby="titulo-proyectos">
+        <div class="container">
+          <h2 class="section__title" id="titulo-proyectos">Proyectos</h2>
+          <p class="section__lead">
+            Algunos de los proyectos que he hecho. Cada uno enlaza a su código en GitHub.
+          </p>
+          <div class="projects" id="lista-proyectos"></div>
+          <noscript>
+            <p>
+              Activa JavaScript para ver los proyectos, o míralos en
+              <a href="https://github.com/Andersonandy1812?tab=repositories">mi GitHub</a>.
+            </p>
+          </noscript>
+        </div>
+      </section>
+
+      <!-- Contacto -->
+      <section class="section" id="contacto" aria-labelledby="titulo-contacto">
+        <div class="container contact">
+          <div class="contact__info">
+            <h2 class="section__title" id="titulo-contacto">Contacto</h2>
+            <p>¿Tienes un proyecto o una oportunidad? Escríbeme y te respondo.</p>
+            <ul class="contact__list">
+              <li>
+                <span>Correo</span>
+                <a href="mailto:anderson.andy1812@gmail.com">anderson.andy1812@gmail.com</a>
+              </li>
+              <li>
+                <span>Teléfono</span>
+                <a href="tel:+18496376133">(849) 637-6133</a>
+              </li>
+              <li>
+                <span>GitHub</span>
+                <a href="https://github.com/Andersonandy1812" target="_blank" rel="noopener">Andersonandy1812</a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="form" action="https://api.web3forms.com/submit" method="POST" id="form-contacto">
+            <input type="hidden" name="access_key" value="8e2d9a22-94c8-49f0-baae-0aabeab489a6" />
+            <input type="hidden" name="subject" value="Nuevo mensaje desde el portafolio" />
+            <input type="checkbox" name="botcheck" class="form__honeypot" tabindex="-1" autocomplete="off" />
+
+            <label class="form__field">
+              <span>Nombre</span>
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label class="form__field">
+              <span>Correo</span>
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+            <label class="form__field">
+              <span>Asunto</span>
+              <input type="text" name="titulo" required />
+            </label>
+            <label class="form__field">
+              <span>Mensaje</span>
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button class="btn btn--primary" type="submit">Enviar mensaje</button>
+            <p class="form__status" id="form-estado" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="anio">2024</span> Anderson J. Rosario Peña</p>
       </div>
-    </section>
-    <!-------------------------This is to get access to the js file-->
-    <script type="text/javascript" src="app.js"></script>
+    </footer>
+
+    <a class="to-top" id="to-top" href="#inicio" aria-label="Volver arriba">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+        <path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </a>
+
+    <script src="assets/js/projects.js"></script>
+    <script src="assets/js/main.js"></script>
   </body>
 </html>
